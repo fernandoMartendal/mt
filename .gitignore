@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# PHP dependencies
+vendor/
+
+# JS dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime and cache
+storage/logs/
+storage/cache/
+storage/tmp/
+
+# User uploads and generated media
+public/uploads/
+
+# Build artifacts
+dist/
+build/
+
